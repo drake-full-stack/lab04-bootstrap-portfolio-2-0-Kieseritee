@@ -4,12 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Torsten - Portfolio</title>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <!-- Add to your <head> -->
+
+
 </head>
 <body>
     <!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top ">
     <div class="container">
         <a class="navbar-brand" href="#">Torsten</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -34,7 +38,8 @@
             </div>
             <div class="col-lg-8 mx-auto text-left">
                 <!-- Your content centered in 8/12 columns -->
-<h2>About Me</h2>
+        <section id="about">
+        <h2>About Me</h2>
         <p> I am currently studying AI, CS, and Data Analytics at Drake University. I like to waste my time making inarguably contrived and stupid solutions to my problems. Right now I am taking a full-stack web development course in which I hope to build on my skills as a programmer apply what I've learned.</p>
         <p> Outside of this whole school and work thing, I like to play my instruments, go to concerts, and revel in the world of music. I've spent way too many days of my life suffering in the sweltering sun of the summer scene, baking in the basement of a bachelor student, or freezing in the frigid free roam of Alpine Valley... all for music.</p>
     </section>
@@ -59,8 +64,15 @@
     </section> -->
 
     <!-- Projects Section -->
+
+
+
+
+    <section id="projects">
+
 <div class="row justify-content-center">
-    <div class="col-lg-6">
+                    <h3>Projects</h3>
+    <!-- <div class="col-lg-6"> -->
 <div id="carouselExampleIndicators" class="carousel slide">
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -69,25 +81,33 @@
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="...">
+      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="Wordle Game">
         <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+        <h5>Wordle Game</h5>
+        <p>Interactive word-guessing game built with HTML, CSS, and JavaScript. Features keyboard input and color-coded feedback.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/drake-full-stack/lab02-css-wordle-layout-Kieseritee" class="btn btn-outline-primary">
+    <i data-lucide="github"></i> View Code
+</a>
       </div>
 
     </div>
     <div class="carousel-item">
-      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="...">
+      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="My Portfolio">
         <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+        <h5>Portfolio Website</h5>
+        <p>Personal portfolio showcasing web development projects and skills. Built with responsive design principles.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, Bootstrap</p>
+        <a href="https://github.com/drake-full-stack/lab01-portfolio-template-Kieseritee" class="btn btn-outline-primary">
+    <i data-lucide="github"></i> View Code
+</a>
       </div>
     </div>
     <div class="carousel-item">
-      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="...">
+      <img src="placeholder.com-1280x720.png" class="d-block w-100" alt="placeholder">
         <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
+        <h5>Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
       </div>
     </div>
   </div>
@@ -100,42 +120,16 @@
     <span class="visually-hidden">Next</span>
   </button>
 </div></div>
-</div>
+<!-- </div> -->
 
-
-
-
-    <section id="projects">
-        <h2>My Projects</h2>
-        
-        <div class="project">
-            <h3>Wordle Game</h3>
-            <p>Interactive word-guessing game built with HTML, CSS, and JavaScript. Features keyboard input and color-coded feedback.</p>
-            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-            <a href="#">View Project</a> | <a href="#">View Code</a>
-        </div>
-
-        <div class="project">
-            <h3>Portfolio Website</h3>
-            <p>Personal portfolio showcasing web development projects and skills. Built with responsive design principles.</p>
-            <p><strong>Technologies:</strong> HTML, CSS, Bootstrap</p>
-            <a href="#">View Project</a> | <a href="#">View Code</a>
-        </div>
-
-        <div class="project">
-            <h3>Future Project</h3>
-            <p>Exciting new project coming soon! Check back for updates.</p>
-            <p><strong>Technologies:</strong> TBD</p>
-            <a href="#">Coming Soon</a>
-        </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact">
         <h2>Get In Touch</h2>
         <p>I suffer from the awful trait of never checking my inbox and forgetting to reply, so linking these might actually be moot.</p>
-        <p>Email: torsten@busch.haus</p>
-        <p>GitHub: github.com/kieseritee</p>
+       <i data-lucide="mail"></i> Torsten@Busch.haus
+        <p><i data-lucide="github"></i> Kieseritee</p>
     </section>
 
     <footer>

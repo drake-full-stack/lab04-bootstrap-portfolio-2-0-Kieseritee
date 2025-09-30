@@ -5,6 +5,12 @@
     box-sizing: border-box;
 }
 
+/* Keep Bootstrap's .btn behavior but change appearance */
+.btn-primary {
+    background: linear-gradient(45deg, #1c6b46, #45bf87);
+    border: none;
+    /* Your custom styling */
+}
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
